@@ -18,6 +18,9 @@ de datos.
    Cobros (Mercado Pago + PayPal): ver `PAGOS.md`.
 3. `cd front && npm install`, configurar `.env` (desde `.env.example`) con la URL del backend,
    `npm run dev`.
+4. Opcional: `cd mcp && npm install` para conectar un asistente de IA a la tienda con el
+   servidor MCP (buscar piezas, piezas compatibles con un vehículo, ficha y estado de un
+   pedido). Ver `mcp/README.md`.
 
 ## Práctica P3-1: auditoría de calidad (Lighthouse)
 
